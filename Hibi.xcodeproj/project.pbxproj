@@ -1,0 +1,703 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04F6A6A23E6C2747425048CE /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6EBBF4768D33F7C856E77AFE /* Localizable.xcstrings */; };
+		0D04AC2B1056F8AF5092F560 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B7BF07CCCDF6A6828ACA9D1 /* Foundation.framework */; };
+		1C42F11A29D46C7925257695 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B2BB4E235CC818484705EF1F /* Assets.xcassets */; };
+		2E24C3DA833C1E3934581F9F /* HibiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2B039A59B75E82004AAD28D /* HibiApp.swift */; };
+		3264554893BBACB59C850953 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B7BF07CCCDF6A6828ACA9D1 /* Foundation.framework */; };
+		373C1DFBF92585D7DBE90474 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 71C125DA9166CC554B54EEB3 /* Localizable.xcstrings */; };
+		424DCC0862160F92E70C303E /* CalendarDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F4E60378AD632BA5F00111 /* CalendarDay.swift */; };
+		453E87FF049AB7BA03DBC98A /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A7B1CBB8CFBD9EFECDB4A82 /* WidgetSnapshot.swift */; };
+		50E04337F46F78704CF5F9B3 /* MonthlyReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = A99B9A88E7509A92154324ED /* MonthlyReview.swift */; };
+		6543E73FD333FDECF079CFC7 /* DailyEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DB418669B78877D274D0AF9 /* DailyEntry.swift */; };
+		6AF4B4CFF46A8F0DB9B49716 /* LocalEntryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A63691CCBA83A66EC33A181 /* LocalEntryRepository.swift */; };
+		81365C7490443A9B91313049 /* StampMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ABC4B675EBE1A3D8F4A9FC3 /* StampMark.swift */; };
+		87E3FBCBA565DC8045627C3A /* JournalCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAD502E4F46D9604BF815B87 /* JournalCalendar.swift */; };
+		9FFD657B5CB3B3CAC16170B9 /* StampMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ABC4B675EBE1A3D8F4A9FC3 /* StampMark.swift */; };
+		A0431E01A63A9C6B27DC2292 /* FoundationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DCB2CD91200BBE9F8C7F197 /* FoundationTests.swift */; };
+		A8D1F682B525911109469418 /* CalendarScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9762ED1CB86AA94C67E86212 /* CalendarScreen.swift */; };
+		B04517C4DEF69088F95C4BAC /* DailyEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DB418669B78877D274D0AF9 /* DailyEntry.swift */; };
+		B8F3824A66FE80E7FB5F0DFA /* HibiWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4026BA9CAD7B1E893D2990B1 /* HibiWidget.swift */; };
+		C233DEF5A4A051AE467ABD16 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 477803218BDE9032D746D391 /* Foundation.framework */; };
+		C4529033B1C426F85A8EB3B6 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A7B1CBB8CFBD9EFECDB4A82 /* WidgetSnapshot.swift */; };
+		C8BCDE612DC2FF2CDA42B301 /* StampPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF86EDD6E12754B9C525F755 /* StampPicker.swift */; };
+		D2EFDCA61A6A3B76BB80F7A1 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 641F10FDA44F00A10D5C83CF /* SettingsScreen.swift */; };
+		DE8B689CA69F3C4E580D57B3 /* ReviewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AAB393455C1EA8A1C68396C /* ReviewScreen.swift */; };
+		E1C6BFBF40D5AE9B1D9ED297 /* CalendarDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F4E60378AD632BA5F00111 /* CalendarDay.swift */; };
+		FE81949E7A017F9F301BBDD5 /* HibiWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 8CC9CA03B3E146BCE4CA3CE7 /* HibiWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		330AF9FCBE0AA8746C267E31 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 755BD1C607FB7CC10BF7F99F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F1E6BD9EA0BE67570E72DC3;
+			remoteInfo = Hibi;
+		};
+		8F06B7E4FE9A7D982CCF31FB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 755BD1C607FB7CC10BF7F99F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9E276C5DE7C884E1427FAF37;
+			remoteInfo = HibiWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		5CC491204D08FED844F0B84D /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FE81949E7A017F9F301BBDD5 /* HibiWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		05F4E60378AD632BA5F00111 /* CalendarDay.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CalendarDay.swift; path = Domain/CalendarDay.swift; sourceTree = "<group>"; };
+		0B7BF07CCCDF6A6828ACA9D1 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		14B7B5014597FDF478D5AB2E /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A7B1CBB8CFBD9EFECDB4A82 /* WidgetSnapshot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WidgetSnapshot.swift; sourceTree = "<group>"; };
+		4026BA9CAD7B1E893D2990B1 /* HibiWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HibiWidget.swift; sourceTree = "<group>"; };
+		477803218BDE9032D746D391 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		4DCB2CD91200BBE9F8C7F197 /* FoundationTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FoundationTests.swift; sourceTree = "<group>"; };
+		4ED40FD607291996EB2A4E40 /* Hibi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hibi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		641F10FDA44F00A10D5C83CF /* SettingsScreen.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
+		6EBBF4768D33F7C856E77AFE /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; name = Localizable.xcstrings; path = App/Localizable.xcstrings; sourceTree = "<group>"; };
+		71C125DA9166CC554B54EEB3 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		7ABC4B675EBE1A3D8F4A9FC3 /* StampMark.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StampMark.swift; sourceTree = "<group>"; };
+		8AAB393455C1EA8A1C68396C /* ReviewScreen.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReviewScreen.swift; sourceTree = "<group>"; };
+		8CC9CA03B3E146BCE4CA3CE7 /* HibiWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HibiWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9762ED1CB86AA94C67E86212 /* CalendarScreen.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CalendarScreen.swift; sourceTree = "<group>"; };
+		9A63691CCBA83A66EC33A181 /* LocalEntryRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LocalEntryRepository.swift; path = Data/LocalEntryRepository.swift; sourceTree = "<group>"; };
+		9DB418669B78877D274D0AF9 /* DailyEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DailyEntry.swift; path = Domain/DailyEntry.swift; sourceTree = "<group>"; };
+		A99B9A88E7509A92154324ED /* MonthlyReview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MonthlyReview.swift; path = Domain/MonthlyReview.swift; sourceTree = "<group>"; };
+		AAD502E4F46D9604BF815B87 /* JournalCalendar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JournalCalendar.swift; sourceTree = "<group>"; };
+		B2BB4E235CC818484705EF1F /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = App/Assets.xcassets; sourceTree = "<group>"; };
+		BDECC64AD26EA697DD717CAE /* HibiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HibiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF86EDD6E12754B9C525F755 /* StampPicker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StampPicker.swift; sourceTree = "<group>"; };
+		C1A1F985C0E5418E02DEE714 /* HibiGroups.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = HibiGroups.entitlements; sourceTree = "<group>"; };
+		F2B039A59B75E82004AAD28D /* HibiApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HibiApp.swift; path = App/HibiApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		21AC9478E9E55B61C1D15A69 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C233DEF5A4A051AE467ABD16 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5CBF83114EADFDF2EECEB045 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D04AC2B1056F8AF5092F560 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E390749202995FC700DB9750 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3264554893BBACB59C850953 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		12C5BFFFFA2CC18E6C3602C3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6EBBF4768D33F7C856E77AFE /* Localizable.xcstrings */,
+				F2B039A59B75E82004AAD28D /* HibiApp.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		15848728A55C92BA8E936A20 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				9A63691CCBA83A66EC33A181 /* LocalEntryRepository.swift */,
+			);
+			name = Data;
+			sourceTree = "<group>";
+		};
+		3B1DB152772C5B76B694052E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1A7B1CBB8CFBD9EFECDB4A82 /* WidgetSnapshot.swift */,
+				C1A1F985C0E5418E02DEE714 /* HibiGroups.entitlements */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		422F3A10616452810E211925 /* HibiTests */ = {
+			isa = PBXGroup;
+			children = (
+				4DCB2CD91200BBE9F8C7F197 /* FoundationTests.swift */,
+			);
+			name = HibiTests;
+			path = HibiTests;
+			sourceTree = "<group>";
+		};
+		4BE63F08371439DF6BDC5787 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4ED40FD607291996EB2A4E40 /* Hibi.app */,
+				BDECC64AD26EA697DD717CAE /* HibiTests.xctest */,
+				8CC9CA03B3E146BCE4CA3CE7 /* HibiWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5A5266C5C49BB3C1B6CE16D2 = {
+			isa = PBXGroup;
+			children = (
+				4BE63F08371439DF6BDC5787 /* Products */,
+				BC56379CB602295A56261527 /* Frameworks */,
+				8681F10E476E349D4BBD68BC /* Hibi */,
+				422F3A10616452810E211925 /* HibiTests */,
+				F25BE5530FACF3A64926A82B /* HibiWidget */,
+			);
+			sourceTree = "<group>";
+		};
+		8681F10E476E349D4BBD68BC /* Hibi */ = {
+			isa = PBXGroup;
+			children = (
+				12C5BFFFFA2CC18E6C3602C3 /* App */,
+				15848728A55C92BA8E936A20 /* Data */,
+				F95FA228CBB9FD9767CD1282 /* Domain */,
+				A7168AF64E71C40A60F02313 /* Presentation */,
+				3B1DB152772C5B76B694052E /* Shared */,
+				B2BB4E235CC818484705EF1F /* Assets.xcassets */,
+			);
+			name = Hibi;
+			path = Hibi;
+			sourceTree = "<group>";
+		};
+		A7168AF64E71C40A60F02313 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				9762ED1CB86AA94C67E86212 /* CalendarScreen.swift */,
+				AAD502E4F46D9604BF815B87 /* JournalCalendar.swift */,
+				7ABC4B675EBE1A3D8F4A9FC3 /* StampMark.swift */,
+				BF86EDD6E12754B9C525F755 /* StampPicker.swift */,
+				8AAB393455C1EA8A1C68396C /* ReviewScreen.swift */,
+				641F10FDA44F00A10D5C83CF /* SettingsScreen.swift */,
+			);
+			name = Presentation;
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		BC56379CB602295A56261527 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BCD2EECEF8FE9E3601C907E9 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BCD2EECEF8FE9E3601C907E9 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				0B7BF07CCCDF6A6828ACA9D1 /* Foundation.framework */,
+				477803218BDE9032D746D391 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		F25BE5530FACF3A64926A82B /* HibiWidget */ = {
+			isa = PBXGroup;
+			children = (
+				4026BA9CAD7B1E893D2990B1 /* HibiWidget.swift */,
+				71C125DA9166CC554B54EEB3 /* Localizable.xcstrings */,
+				14B7B5014597FDF478D5AB2E /* Info.plist */,
+			);
+			name = HibiWidget;
+			path = HibiWidget;
+			sourceTree = "<group>";
+		};
+		F95FA228CBB9FD9767CD1282 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				9DB418669B78877D274D0AF9 /* DailyEntry.swift */,
+				05F4E60378AD632BA5F00111 /* CalendarDay.swift */,
+				A99B9A88E7509A92154324ED /* MonthlyReview.swift */,
+			);
+			name = Domain;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		70116EF51F092007E333DC27 /* HibiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 965A8A8969214A739861DD17 /* Build configuration list for PBXNativeTarget "HibiTests" */;
+			buildPhases = (
+				53ACF197B0F8911B06F48C26 /* Sources */,
+				5CBF83114EADFDF2EECEB045 /* Frameworks */,
+				749D0BDCBBC8A923E7115546 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				33B910B487DB0CE6984A833C /* PBXTargetDependency */,
+			);
+			name = HibiTests;
+			productName = HibiTests;
+			productReference = BDECC64AD26EA697DD717CAE /* HibiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9E276C5DE7C884E1427FAF37 /* HibiWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E74076FC08215F8687B96F9 /* Build configuration list for PBXNativeTarget "HibiWidget" */;
+			buildPhases = (
+				F17B93728AD9743A865941F8 /* Sources */,
+				21AC9478E9E55B61C1D15A69 /* Frameworks */,
+				A818875A04B9BB77BCEADE2E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HibiWidget;
+			productName = HibiWidget;
+			productReference = 8CC9CA03B3E146BCE4CA3CE7 /* HibiWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		9F1E6BD9EA0BE67570E72DC3 /* Hibi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3AF66C75757D23FE397390D5 /* Build configuration list for PBXNativeTarget "Hibi" */;
+			buildPhases = (
+				3CC6E047409F724B2BBFC78B /* Sources */,
+				E390749202995FC700DB9750 /* Frameworks */,
+				B8FEB8A6ED9BED52732D6601 /* Resources */,
+				5CC491204D08FED844F0B84D /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				988D3284BCF2C9E991819B51 /* PBXTargetDependency */,
+			);
+			name = Hibi;
+			productName = Hibi;
+			productReference = 4ED40FD607291996EB2A4E40 /* Hibi.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		755BD1C607FB7CC10BF7F99F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = AB26C402C9B76D40521B5040 /* Build configuration list for PBXProject "Hibi" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hant",
+				ja,
+			);
+			mainGroup = 5A5266C5C49BB3C1B6CE16D2;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4BE63F08371439DF6BDC5787 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9F1E6BD9EA0BE67570E72DC3 /* Hibi */,
+				70116EF51F092007E333DC27 /* HibiTests */,
+				9E276C5DE7C884E1427FAF37 /* HibiWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		749D0BDCBBC8A923E7115546 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A818875A04B9BB77BCEADE2E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				373C1DFBF92585D7DBE90474 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8FEB8A6ED9BED52732D6601 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04F6A6A23E6C2747425048CE /* Localizable.xcstrings in Resources */,
+				1C42F11A29D46C7925257695 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3CC6E047409F724B2BBFC78B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E24C3DA833C1E3934581F9F /* HibiApp.swift in Sources */,
+				6AF4B4CFF46A8F0DB9B49716 /* LocalEntryRepository.swift in Sources */,
+				6543E73FD333FDECF079CFC7 /* DailyEntry.swift in Sources */,
+				E1C6BFBF40D5AE9B1D9ED297 /* CalendarDay.swift in Sources */,
+				A8D1F682B525911109469418 /* CalendarScreen.swift in Sources */,
+				87E3FBCBA565DC8045627C3A /* JournalCalendar.swift in Sources */,
+				9FFD657B5CB3B3CAC16170B9 /* StampMark.swift in Sources */,
+				C8BCDE612DC2FF2CDA42B301 /* StampPicker.swift in Sources */,
+				50E04337F46F78704CF5F9B3 /* MonthlyReview.swift in Sources */,
+				DE8B689CA69F3C4E580D57B3 /* ReviewScreen.swift in Sources */,
+				D2EFDCA61A6A3B76BB80F7A1 /* SettingsScreen.swift in Sources */,
+				C4529033B1C426F85A8EB3B6 /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		53ACF197B0F8911B06F48C26 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0431E01A63A9C6B27DC2292 /* FoundationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17B93728AD9743A865941F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8F3824A66FE80E7FB5F0DFA /* HibiWidget.swift in Sources */,
+				453E87FF049AB7BA03DBC98A /* WidgetSnapshot.swift in Sources */,
+				424DCC0862160F92E70C303E /* CalendarDay.swift in Sources */,
+				B04517C4DEF69088F95C4BAC /* DailyEntry.swift in Sources */,
+				81365C7490443A9B91313049 /* StampMark.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		33B910B487DB0CE6984A833C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Hibi;
+			target = 9F1E6BD9EA0BE67570E72DC3 /* Hibi */;
+			targetProxy = 330AF9FCBE0AA8746C267E31 /* PBXContainerItemProxy */;
+		};
+		988D3284BCF2C9E991819B51 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HibiWidget;
+			target = 9E276C5DE7C884E1427FAF37 /* HibiWidget */;
+			targetProxy = 8F06B7E4FE9A7D982CCF31FB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1482CE16D191A5CED61FA87A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Hibi/Shared/HibiGroups.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HibiWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.hibi.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		19BF9E76050ED6BDE12C0EC7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "IconColorBlock IconGalleryWall IconPinePeach IconVermilion IconEditorial IconInkMint IconHygge";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Hibi/Shared/HibiGroups.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Hibi/App/Hibi-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = hibi.;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.hibi;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3808F55458460F645F22830B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.hibi.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hibi.app/Hibi";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5C691C7CAA0B66299803961C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Hibi/Shared/HibiGroups.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HibiWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.hibi.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8CCA4FF71CE1E6297AFFB80A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "IconColorBlock IconGalleryWall IconPinePeach IconVermilion IconEditorial IconInkMint IconHygge";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Hibi/Shared/HibiGroups.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Hibi/App/Hibi-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = hibi.;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.hibi;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E82600A3207BA1B24505D8E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.hibi.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hibi.app/Hibi";
+			};
+			name = Debug;
+		};
+		F9FBE06FD6EB969782A6E6F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FADA57EE30A9D06ADA5B6750 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3AF66C75757D23FE397390D5 /* Build configuration list for PBXNativeTarget "Hibi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CCA4FF71CE1E6297AFFB80A /* Release */,
+				19BF9E76050ED6BDE12C0EC7 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E74076FC08215F8687B96F9 /* Build configuration list for PBXNativeTarget "HibiWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5C691C7CAA0B66299803961C /* Release */,
+				1482CE16D191A5CED61FA87A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		965A8A8969214A739861DD17 /* Build configuration list for PBXNativeTarget "HibiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3808F55458460F645F22830B /* Release */,
+				E82600A3207BA1B24505D8E3 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AB26C402C9B76D40521B5040 /* Build configuration list for PBXProject "Hibi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9FBE06FD6EB969782A6E6F7 /* Debug */,
+				FADA57EE30A9D06ADA5B6750 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 755BD1C607FB7CC10BF7F99F /* Project object */;
+}
